@@ -1,0 +1,1 @@
+Version=1.2 Codename=Zoink Release date=May 7 2026 EOL=May 30 2026 Based on=Debian 13 Trixie Based on For 32 Bit=Debian 12 Bookworm Status=obsolete release Codename announced date=April 24 2026 Architectures=Same As Debian 13 And 12 New Features=Switched Base from ubuntu to Debian
