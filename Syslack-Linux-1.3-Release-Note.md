@@ -1,0 +1,1 @@
+Version=1.3 Codename=Sunix Release date=May 9 2026 EOL=June 22 2026 Based on=Debian 13 Trixie Based on For 32 Bit=Debian 12 Bookworm Status=oldstable release Codename announced date=April 24 2026 Architectures=Same as Debian 13 And 12 New Features=Changed init system systemd to openrc for EABI ARM,32-bit PC,MIPS little endian,64-bit MIPS little endian
