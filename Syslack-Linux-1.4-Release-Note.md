@@ -1,0 +1,1 @@
+Version=1.4 Codename=Riot Release date=May 9 2026 EOL=June 22 2026 Based on=Alpine Linux Status=Current oldstable release Codename announced date=April 24 2026 Architectures=Same As Alpine Linux New Features=Switched Base from debian to alpine linux
